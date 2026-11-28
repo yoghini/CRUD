@@ -1,5 +1,5 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
+## Date:28/11/2026
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
@@ -17,7 +17,84 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 9. Design the HTML page with separate forms/buttons for Add, View, Update, and Delete operations.
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
+## TECHNOLOGIES USED
+- Python
+- Django
+- HTML
+- CSS
+- SQLite
+
+## FEATURES
+- View student records
+- Add students through Django Admin
+- Update student details through Django Admin
+- Delete student records through Django Admin
+
+## STUDENT DETAILS
+- Reference Number
+- Full Name
+- Email
+- Department
+- Year of Study
+- Date of Birth
+- Gender
+- Address
+
+## HOW TO RUN
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run migrations:
+   python manage.py migrate
+
+3. Start the server:
+   python manage.py runserver
+
+4. Open:
+   http://127.0.0.1:8000/
+
 ## PROGRAM
+delete.html code:
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Delete Student</title>
+
+</head>
+
+<body>
+
+    <h1>Delete Student</h1>
+
+    <p>
+        Are you sure you want to delete
+        <strong>{{ student.full_name }}</strong>?
+    </p>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <button type="submit">
+            Yes, Delete
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="{% url 'home' %}">
+        Cancel
+    </a>
+
+</body>
+
+</html>`
+
 
 
 
