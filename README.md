@@ -99,6 +99,10 @@ delete.html code:
 
 
 ## OUTPUT
+Admin page:
+<img width="1906" height="1008" alt="image" src="https://github.com/user-attachments/assets/4077f8f1-68d1-4d09-a13f-e303450b9903" />
+View page:
+<img width="1911" height="970" alt="image" src="https://github.com/user-attachments/assets/388bb668-060b-417d-a6d7-1bc0b7dec4e1" />
 
 
 
